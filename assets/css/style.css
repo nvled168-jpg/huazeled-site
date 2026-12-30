@@ -342,6 +342,6 @@ figure figcaption{line-height:1.6}
 }
 
 /* Logo */
-.brand-logo{height:40px;width:auto;display:block}
-.site-footer .brand-logo{height:34px}
+.brand-logo{height:48px;width:auto;display:block}
+.site-footer .brand-logo{height:38px}
 @media (max-width:560px){.brand-logo{height:32px}.site-footer .brand-logo{height:30px}}
