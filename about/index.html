@@ -28,7 +28,7 @@
     <div class="header-cta">
       <a class="header-phone" href="tel:+8618038141365">180 3814 1365<small>手机 / 微信同号</small></a>
       <a class="btn btn--primary" href="/contact/">获取报价</a>
-      <button class="nav-toggle" id="navToggle" aria-label="打开菜单"><span></span><span></span><span></span></button>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header><section class="page-hero">
@@ -67,6 +67,21 @@
   <h2>九道工序，全部拍自我们的车间</h2>
   <p>一块模组从裸板进厂，到成为检测合格的箱体出厂，依次经过以下工位。</p>
 </div><div class="grid grid-3"><div class="feature"><span class="num">01</span><h3>锡膏印刷</h3><p>锡膏通过不锈钢钢网印刷到焊盘上，印刷机按板型编程，不靠人工手感调节。</p></div><div class="feature"><span class="num">02</span><h3>高速 SMT 贴装</h3><p>LED 灯珠、驱动 IC 与阻容件由飞达供料，贴片头高速贴装。</p></div><div class="feature"><span class="num">03</span><h3>回流焊</h3><p>电路板按多温区曲线过炉，P0.9 模组与 P10 模组不会使用同一套焊接参数。</p></div><div class="feature"><span class="num">04</span><h3>灌胶与遮蔽</h3><p>在涂覆前点胶遮蔽模组表面，保证整面遮蔽层厚度均匀。</p></div><div class="feature"><span class="num">05</span><h3>烘干固化</h3><p>涂覆后的模组在架式烘干线上固化，达标后才转入组装工序。</p></div><div class="feature"><span class="num">06</span><h3>箱体组装</h3><p>箱体在车间流水线上连续组装并上架，同一批次从框架装配到测试保持顺序。</p></div><div class="feature"><span class="num">07</span><h3>模组老化</h3><p>模组在老化架上通电老化，虚焊与弱灯在封箱之前就会暴露出来。</p></div><div class="feature"><span class="num">08</span><h3>整箱老化</h3><p>整箱再老化一次，随后检查死点、亮度与色均匀度。</p></div><div class="feature"><span class="num">09</span><h3>过程检验</h3><p>过程质检按批次在车间现场记录，而不是订单结束时再补。</p></div></div></div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="section-head">
+  <div class="eyebrow">车间实拍</div>
+  <h2>两分钟看完这条产线</h2>
+  <p>拍摄于深圳宝安厂房：SMT 贴装、箱体组装、老化架与最终检测，即上面九道工序的同一层车间。</p>
+</div>
+    <video controls preload="metadata" playsinline poster="/assets/images/about-factory-md.webp" style="width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:#000">
+      <source src="/assets/video/factory.mp4" type="video/mp4">
+      你的浏览器不支持内嵌视频播放。
+    </video>
+    <p style="color:#8e9cb0;font-size:13.5px;margin-top:12px">华泽光电深圳宝安厂房实拍，2 分 03 秒，现场收音已去除。</p>
+  </div>
 </section>
 
 <section class="section section--soft">
@@ -147,7 +162,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 深圳华泽光电科技有限公司 版权所有</span>
-      <span>粤ICP备19123979号 · 周一至周六 09:00–18:00</span>
+      <span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备19123979号</a> · 周一至周六 09:00–18:00</span>
     </div>
   </div>
 </footer>
@@ -158,7 +173,7 @@
 <script>
 (function(){
   var t=document.getElementById('navToggle'),n=document.getElementById('nav');
-  if(t&&n){t.addEventListener('click',function(){n.classList.toggle('open')});}
+  if(t&&n){t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});}
 })();
 </script>
 </body>
