@@ -15,8 +15,9 @@
 <meta name="theme-color" content="#0a0e14">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/style.css">
-<meta name="baidu-site-verification" content="codeva-0N5d0DOWls"><meta name="360-site-verification" content="e67cd58e3e4f90c846032d0272c64949">
 
+<meta name="baidu-site-verification" content="codeva-0N5d0DOWls"><meta name="360-site-verification" content="e67cd58e3e4f90c846032d0272c64949">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "怎么选点间距？", "acceptedAnswer": {"@type": "Answer", "text": "按最近观看距离定：室内屏点间距（mm）约等于最近观看距离（米），例如最近 3 米看，选 P3 及以下；有近距离观看或拍摄需求时再往小选一档。户外屏按 3–5 倍距离放宽，同时亮度要 ≥5,000 nits。"}}, {"@type": "Question", "name": "一平方要多少块箱体？", "acceptedAnswer": {"@type": "Answer", "text": "看箱体尺寸。常见室内 600 × 337.5 mm 箱体每平方米约 4.94 块，户外 1000 × 1000 mm 箱体每平方米 1 块，租赁 500 × 1000 mm 箱体每平方米 2 块。实际数量按屏体宽高分别除以箱体宽高后向上取整，再相乘。"}}, {"@type": "Question", "name": "生产周期多久？", "acceptedAnswer": {"@type": "Answer", "text": "标准款：户外箱体 1–6 件自订单确认起 8 天，单台室内海报屏 11 天；超出该数量或定制项目按点间距与数量单独报交期，近期订单平均 15 天。"}}, {"@type": "Question", "name": "质保和售后怎么算？", "acceptedAnswer": {"@type": "Answer", "text": "两年质量保修，保修期内免费维修（含人工与材料），并提供终身维护；故障报修后 24 小时内技术响应，必要备件随货发出。"}}, {"@type": "Question", "name": "支持哪些付款方式？", "acceptedAnswer": {"@type": "Answer", "text": "T/T 电汇为标准方式，同时接受 L/C、信用卡、Western Union、MoneyGram 与 PayPal，付款方式在合同里写明。"}}, {"@type": "Question", "name": "可以来工厂看样吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。工厂与展厅在同一栋楼：深圳市宝安区石岩街道塘头社区科技四路精诚达工业园 C 栋，周一至周六，建议提前预约，可按你的点间距提前点亮样品。"}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -38,6 +39,78 @@
     <div class="eyebrow" style="margin-top:22px;color:#7fd0ff">联系我们</div>
     <h1>把尺寸和视距发过来，一个工作日内回复配置</h1>
     <p>电话、微信与邮箱由同一位工程师接收，不经过销售总机转接。</p>
+  </div>
+</section><section class="section" id="inquiry">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">在线询价</div>
+      <h2>填一下尺寸和用途，一个工作日内回复配置</h2>
+      <p>表单直达工程邮箱，不经过销售总机。带 * 为必填。</p>
+    </div>
+    <form class="inq-form" id="inqForm" autocomplete="on">
+      <div class="inq-row">
+        <div class="inq-field"><label for="inqName">称呼 *</label><input id="inqName" name="name" type="text" maxlength="40" placeholder="如：张工 / 王经理" required></div>
+        <div class="inq-field"><label for="inqPhone">手机 / 微信 *</label><input id="inqPhone" name="phone" type="tel" maxlength="40" placeholder="方便回电的号码" required></div>
+      </div>
+      <div class="inq-row">
+        <div class="inq-field"><label for="inqEmail">邮箱（选填）</label><input id="inqEmail" name="email" type="email" maxlength="80" placeholder="用于接收图纸与报价单"></div>
+        <div class="inq-field"><label for="inqScene">使用场景</label>
+          <select id="inqScene" name="scene">
+            <option value="">请选择</option>
+            <option>室内小间距 / 会议屏</option>
+            <option>室内全彩 / 大厅屏</option>
+            <option>户外广告屏</option>
+            <option>体育场馆围挡屏</option>
+            <option>租赁 / 活动舞台</option>
+            <option>透明屏 / 柔性异形屏</option>
+            <option>LED 海报屏 / 立式屏</option>
+            <option>其他 / 不确定</option>
+          </select>
+        </div>
+      </div>
+      <div class="inq-field"><label for="inqSize">屏体尺寸与观看距离（选填）</label><input id="inqSize" name="size" type="text" maxlength="80" placeholder="如：宽 6 米 × 高 3 米，最近观看 3 米，户外立柱安装"></div>
+      <div class="inq-field"><label for="inqMsg">需求描述 *</label><textarea id="inqMsg2" name="message" rows="4" maxlength="800" placeholder="用途、安装方式、项目地点、期望交付时间，或直接写「要报价」" required></textarea></div>
+      <input type="text" name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true">
+      <div class="inq-actions">
+        <button class="btn btn--primary" type="submit">提交询价</button>
+        <span class="inq-tip">或直接联系：<a href="tel:+8618038141365">180 3814 1365</a>（微信同号）</span>
+      </div>
+      <div class="inq-msg" id="inqMsg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+<script>
+(function(){
+  var f = document.getElementById('inqForm');
+  if (!f) return;
+  var msg = document.getElementById('inqMsg');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var btn = f.querySelector('button[type="submit"]');
+    var data = {};
+    new FormData(f).forEach(function(v,k){ data[k] = String(v).trim(); });
+    if (!data.name || !(data.phone || data.email) || !data.message) {
+      msg.className = 'inq-msg inq-msg--err'; msg.textContent = '请填写称呼、手机/微信（或邮箱）和需求描述。'; return;
+    }
+    btn.disabled = true; btn.textContent = '提交中…';
+    fetch('/api/inquiry', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data)})
+      .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
+      .then(function(j){
+        if (j && j.ok) { msg.className = 'inq-msg inq-msg--ok'; msg.textContent = '已收到，我们会在一个工作日内联系你。急事可直接加微信 18038141365。'; f.reset(); }
+        else { msg.className = 'inq-msg inq-msg--err'; msg.textContent = '在线表单暂时不可用，请直接电话/微信 180 3814 1365，或发邮件到 nicole@nationvisionled.com。'; }
+      })
+      .catch(function(){ msg.className = 'inq-msg inq-msg--err'; msg.textContent = '网络异常，请直接电话/微信 180 3814 1365。'; })
+      .finally(function(){ btn.disabled = false; btn.textContent = '提交询价'; });
+  });
+})();
+</script><section class="section section--soft">
+  <div class="container">
+    <div class="section-head">
+  <div class="eyebrow">常见问题</div>
+  <h2>询价前最常问的几件事</h2>
+  
+</div>
+    <div class="faq-list"><details class="faq"><summary>怎么选点间距？</summary><p>按最近观看距离定：室内屏点间距（mm）约等于最近观看距离（米），例如最近 3 米看，选 P3 及以下；有近距离观看或拍摄需求时再往小选一档。户外屏按 3–5 倍距离放宽，同时亮度要 ≥5,000 nits。</p></details><details class="faq"><summary>一平方要多少块箱体？</summary><p>看箱体尺寸。常见室内 600 × 337.5 mm 箱体每平方米约 4.94 块，户外 1000 × 1000 mm 箱体每平方米 1 块，租赁 500 × 1000 mm 箱体每平方米 2 块。实际数量按屏体宽高分别除以箱体宽高后向上取整，再相乘。</p></details><details class="faq"><summary>生产周期多久？</summary><p>标准款：户外箱体 1–6 件自订单确认起 8 天，单台室内海报屏 11 天；超出该数量或定制项目按点间距与数量单独报交期，近期订单平均 15 天。</p></details><details class="faq"><summary>质保和售后怎么算？</summary><p>两年质量保修，保修期内免费维修（含人工与材料），并提供终身维护；故障报修后 24 小时内技术响应，必要备件随货发出。</p></details><details class="faq"><summary>支持哪些付款方式？</summary><p>T/T 电汇为标准方式，同时接受 L/C、信用卡、Western Union、MoneyGram 与 PayPal，付款方式在合同里写明。</p></details><details class="faq"><summary>可以来工厂看样吗？</summary><p>可以。工厂与展厅在同一栋楼：深圳市宝安区石岩街道塘头社区科技四路精诚达工业园 C 栋，周一至周六，建议提前预约，可按你的点间距提前点亮样品。</p></details></div>
   </div>
 </section>
 <section class="section">
@@ -121,7 +194,7 @@
       </div>
       <div>
         <h4>快速导航</h4>
-        <ul><li><a href="/products/">产品中心</a></li><li><a href="/solutions/">解决方案</a></li><li><a href="/cases/">工程案例</a></li><li><a href="/news/">资讯中心</a></li><li><a href="/about/">关于华泽</a></li><li><a href="/contact/">联系我们</a></li></ul>
+        <ul><li><a href="/products/">产品中心</a></li><li><a href="/solutions/">解决方案</a></li><li><a href="/cases/">工程案例</a></li><li><a href="/news/">资讯中心</a></li><li><a href="/about/">关于华泽</a></li><li><a href="/contact/">联系我们</a></li><li><a href="/tools/selector/">选型工具</a></li></ul>
       </div>
       <div>
         <h4>联系我们</h4>

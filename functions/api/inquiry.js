@@ -1,0 +1,83 @@
+// POST /api/inquiry —— 接收询盘，转发到企业微信/钉钉机器人或 Resend 邮箱
+const json = (data, status = 200) =>
+  new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+  });
+
+export async function onRequestPost({ request, env }) {
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return json({ ok: false, error: "bad_request" }, 400);
+  }
+  const s = (v, n) => String(v == null ? "" : v).trim().slice(0, n);
+  const name = s(body.name, 40);
+  const phone = s(body.phone, 40);
+  const email = s(body.email, 80);
+  const scene = s(body.scene, 40);
+  const size = s(body.size, 80);
+  const message = s(body.message, 800);
+  const honey = s(body.company, 40);
+
+  if (honey) return json({ ok: true }); // 蜜罐字段被填，视为机器人
+  if (!name || !(phone || email) || !message) {
+    return json({ ok: false, error: "missing_fields" }, 400);
+  }
+
+  const text = [
+    "**huazeled.com 新询盘**",
+    "> 称呼：" + name,
+    "> 手机/微信：" + (phone || "未填"),
+    "> 邮箱：" + (email || "未填"),
+    "> 场景：" + (scene || "未填"),
+    "> 尺寸/视距：" + (size || "未填"),
+    "> 需求：" + message,
+  ].join("\n");
+
+  const tasks = [];
+  if (env.QYWX_WEBHOOK) {
+    tasks.push(
+      fetch(env.QYWX_WEBHOOK, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ msgtype: "markdown", markdown: { content: text } }),
+      })
+    );
+  }
+  if (env.DINGTALK_WEBHOOK) {
+    tasks.push(
+      fetch(env.DINGTALK_WEBHOOK, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ msgtype: "markdown", markdown: { title: "huazeled.com 新询盘", text } }),
+      })
+    );
+  }
+  if (env.RESEND_API_KEY && env.INQUIRY_TO) {
+    tasks.push(
+      fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: "Bearer " + env.RESEND_API_KEY },
+        body: JSON.stringify({
+          from: env.INQUIRY_FROM || "website@huazeled.com",
+          to: [env.INQUIRY_TO],
+          subject: "huazeled.com 新询盘：" + name,
+          text: text.replace(/\*\*/g, "").replace(/^> /gm, ""),
+        }),
+      })
+    );
+  }
+
+  if (!tasks.length) return json({ ok: false, error: "not_configured" }, 503);
+
+  const results = await Promise.allSettled(tasks);
+  const anyOk = results.some((r) => r.status === "fulfilled" && r.value && r.value.ok);
+  if (!anyOk) return json({ ok: false, error: "delivery_failed" }, 502);
+  return json({ ok: true });
+}
+
+export async function onRequestGet() {
+  return json({ ok: false, error: "method_not_allowed" }, 405);
+}

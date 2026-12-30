@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED 显示屏选型计算器 | 点间距·箱体数量·功耗估算 | 华泽光电</title>
+<meta name="description" content="输入屏体宽高与最近观看距离，自动计算 LED 显示屏推荐点间距、箱体数量、整屏分辨率、功耗与重量。">
+<link rel="canonical" href="https://www.huazeled.com/tools/selector/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="华泽光电">
+<meta property="og:title" content="LED 显示屏选型计算器 | 点间距·箱体数量·功耗估算 | 华泽光电">
+<meta property="og:description" content="输入屏体宽高与最近观看距离，自动计算 LED 显示屏推荐点间距、箱体数量、整屏分辨率、功耗与重量。">
+<meta property="og:url" content="https://www.huazeled.com/tools/selector/">
+<meta property="og:image" content="https://www.huazeled.com/assets/images/hero-indoor.webp">
+<meta name="theme-color" content="#0a0e14">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+
+<meta name="baidu-site-verification" content="codeva-0N5d0DOWls"><meta name="360-site-verification" content="e67cd58e3e4f90c846032d0272c64949">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="华泽光电首页">
+      <span class="brand-mark">HZ</span>
+      <span class="brand-text"><strong>华泽光电</strong><span>LED 显示屏 · 深圳厂家</span></span>
+    </a>
+    <nav class="nav" id="nav"><a href="/">首页</a><a href="/products/">产品中心</a><a href="/solutions/">解决方案</a><a href="/cases/">工程案例</a><a href="/news/">资讯中心</a><a href="/about/">关于华泽</a><a href="/contact/">联系我们</a></nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+8618038141365">180 3814 1365<small>手机 / 微信同号</small></a>
+      <a class="btn btn--primary" href="/contact/">获取报价</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header><section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="/">首页</a><i>/</i><span>选型工具</span></nav>
+    <div class="eyebrow" style="margin-top:22px;color:#7fd0ff">选型工具</div>
+    <h1>按尺寸和视距算点间距、箱体数量与功耗</h1>
+    <p>填屏体宽高和最近观看距离，自动给出建议点间距、箱体排布、整屏分辨率、功耗与重量估算。数据取自各系列在售型号的箱体参数。</p>
+  </div>
+</section><section class="section" style="padding-top:48px">
+  <div class="container">
+    <div class="sel-wrap">
+      <form class="sel-form" id="selForm" onsubmit="return false">
+        <div class="sel-field">
+          <label>使用环境</label>
+          <div class="sel-radios">
+            <label><input type="radio" name="env" value="indoor" checked> 室内固定安装</label>
+            <label><input type="radio" name="env" value="outdoor"> 户外固定安装</label>
+            <label><input type="radio" name="env" value="rental"> 租赁 / 活动</label>
+          </div>
+        </div>
+        <div class="sel-row">
+          <div class="sel-field"><label for="selW">屏体宽度（米）</label><input id="selW" type="number" step="0.1" min="0.5" max="60" value="6"></div>
+          <div class="sel-field"><label for="selH">屏体高度（米）</label><input id="selH" type="number" step="0.1" min="0.5" max="30" value="3"></div>
+          <div class="sel-field"><label for="selD">最近观看距离（米，可选）</label><input id="selD" type="number" step="0.5" min="0" max="200" value="3"></div>
+        </div>
+        <p class="sel-note">按最近观看距离（米）≈ 点间距（mm）估算；不填距离时，室内默认取 4 mm 以内、户外取 10 mm 以内。结果中的箱体数量按宽高分别向上取整，实际尺寸可能与输入略有出入。</p>
+      </form>
+      <div class="sel-out" id="selOut"></div>
+    </div>
+  </div>
+</section>
+<script>window.__NV_MODELS__ = [{"s":"indoor-fine-pitch","pn":"小间距","n":"P0.9 COB","env":"indoor","pitch":0.9,"cw":600.0,"ch":337.5,"rw":640,"rh":360,"avg":null,"max":null,"wt":4.0},{"s":"indoor-fine-pitch","pn":"小间距","n":"P1.2 COB","env":"indoor","pitch":1.2,"cw":600.0,"ch":337.5,"rw":480,"rh":270,"avg":null,"max":null,"wt":4.0},{"s":"indoor-fine-pitch","pn":"小间距","n":"P1.5 COB","env":"indoor","pitch":1.5,"cw":600.0,"ch":337.5,"rw":384,"rh":216,"avg":null,"max":null,"wt":4.0},{"s":"indoor-led-display","pn":"室内","n":"P1.25 16:9","env":"indoor","pitch":1.25,"cw":600.0,"ch":337.5,"rw":480,"rh":270,"avg":220,"max":650,"wt":4.8},{"s":"indoor-led-display","pn":"室内","n":"P1.5625 16:9","env":"indoor","pitch":1.5625,"cw":600.0,"ch":337.5,"rw":384,"rh":216,"avg":220,"max":650,"wt":4.8},{"s":"indoor-led-display","pn":"室内","n":"P1.875 16:9","env":"indoor","pitch":1.875,"cw":600.0,"ch":337.5,"rw":320,"rh":180,"avg":220,"max":650,"wt":4.8},{"s":"indoor-led-display","pn":"室内","n":"P2.5 16:9","env":"indoor","pitch":2.5,"cw":600.0,"ch":337.5,"rw":240,"rh":136,"avg":220,"max":650,"wt":4.8},{"s":"indoor-led-display","pn":"室内","n":"P1.25 4:3","env":"indoor","pitch":1.25,"cw":640.0,"ch":480.0,"rw":512,"rh":384,"avg":170,"max":500,"wt":6.0},{"s":"indoor-led-display","pn":"室内","n":"P1.538 4:3","env":"indoor","pitch":1.538,"cw":640.0,"ch":480.0,"rw":416,"rh":312,"avg":170,"max":500,"wt":6.0},{"s":"indoor-led-display","pn":"室内","n":"P1.86 4:3","env":"indoor","pitch":1.86,"cw":640.0,"ch":480.0,"rw":344,"rh":258,"avg":170,"max":500,"wt":6.0},{"s":"indoor-led-display","pn":"室内","n":"P2 4:3","env":"indoor","pitch":2.0,"cw":640.0,"ch":480.0,"rw":320,"rh":240,"avg":170,"max":500,"wt":6.0},{"s":"indoor-led-display","pn":"室内","n":"P2.5 4:3","env":"indoor","pitch":2.5,"cw":640.0,"ch":480.0,"rw":256,"rh":192,"avg":170,"max":500,"wt":6.0},{"s":"indoor-led-display","pn":"室内","n":"P3.076 4:3","env":"indoor","pitch":3.076,"cw":640.0,"ch":480.0,"rw":208,"rh":156,"avg":170,"max":500,"wt":6.0},{"s":"outdoor-led-display","pn":"户外","n":"P3.906 户外","env":"outdoor","pitch":3.906,"cw":1000.0,"ch":1000.0,"rw":256,"rh":256,"avg":265,"max":800,"wt":26.0},{"s":"outdoor-led-display","pn":"户外","n":"P4.8 户外","env":"outdoor","pitch":4.8,"cw":1000.0,"ch":1000.0,"rw":208,"rh":208,"avg":265,"max":800,"wt":26.0},{"s":"outdoor-led-display","pn":"户外","n":"P6.25 户外","env":"outdoor","pitch":6.25,"cw":1000.0,"ch":1000.0,"rw":160,"rh":160,"avg":265,"max":800,"wt":26.0},{"s":"outdoor-led-display","pn":"户外","n":"P10.4 户外","env":"outdoor","pitch":10.4,"cw":1000.0,"ch":1000.0,"rw":96,"rh":96,"avg":265,"max":800,"wt":26.0},{"s":"stadium-led-display","pn":"体育场馆","n":"P4 场馆","env":"outdoor","pitch":4.0,"cw":960.0,"ch":960.0,"rw":240,"rh":240,"avg":300,"max":900,"wt":28.0},{"s":"stadium-led-display","pn":"体育场馆","n":"P5 场馆","env":"outdoor","pitch":5.0,"cw":960.0,"ch":960.0,"rw":192,"rh":192,"avg":300,"max":900,"wt":28.0},{"s":"stadium-led-display","pn":"体育场馆","n":"P6.67 场馆","env":"outdoor","pitch":6.67,"cw":960.0,"ch":960.0,"rw":144,"rh":144,"avg":300,"max":900,"wt":28.0},{"s":"stadium-led-display","pn":"体育场馆","n":"P8 场馆","env":"outdoor","pitch":8.0,"cw":960.0,"ch":960.0,"rw":120,"rh":120,"avg":300,"max":900,"wt":28.0},{"s":"stadium-led-display","pn":"体育场馆","n":"P10 场馆","env":"outdoor","pitch":10.0,"cw":960.0,"ch":960.0,"rw":96,"rh":96,"avg":300,"max":900,"wt":28.0},{"s":"rental-led-display","pn":"租赁","n":"P1.953 XR 柔性","env":"rental","pitch":1.953,"cw":500.0,"ch":500.0,"rw":256,"rh":256,"avg":265,"max":800,"wt":6.5},{"s":"rental-led-display","pn":"租赁","n":"P1.953 柔性租赁","env":"rental","pitch":1.953,"cw":500.0,"ch":1000.0,"rw":256,"rh":512,"avg":260,"max":800,"wt":11.0},{"s":"rental-led-display","pn":"租赁","n":"P2.5 租赁","env":"rental","pitch":2.5,"cw":500.0,"ch":1000.0,"rw":200,"rh":400,"avg":260,"max":800,"wt":11.0},{"s":"rental-led-display","pn":"租赁","n":"P2.604 租赁","env":"rental","pitch":2.604,"cw":500.0,"ch":1000.0,"rw":192,"rh":336,"avg":260,"max":800,"wt":11.0},{"s":"rental-led-display","pn":"租赁","n":"P2.976 租赁","env":"rental","pitch":2.976,"cw":500.0,"ch":1000.0,"rw":168,"rh":336,"avg":260,"max":800,"wt":11.0},{"s":"rental-led-display","pn":"租赁","n":"P3.91 租赁","env":"rental","pitch":3.91,"cw":500.0,"ch":1000.0,"rw":128,"rh":256,"avg":260,"max":800,"wt":11.0},{"s":"rental-led-display","pn":"租赁","n":"P2.5 户外租赁","env":"rental","pitch":2.5,"cw":500.0,"ch":1000.0,"rw":200,"rh":400,"avg":260,"max":800,"wt":15.5},{"s":"rental-led-display","pn":"租赁","n":"P2.604 户外租赁","env":"rental","pitch":2.604,"cw":500.0,"ch":1000.0,"rw":192,"rh":336,"avg":260,"max":800,"wt":15.5},{"s":"rental-led-display","pn":"租赁","n":"P2.976 户外租赁","env":"rental","pitch":2.976,"cw":500.0,"ch":1000.0,"rw":168,"rh":336,"avg":260,"max":800,"wt":15.5},{"s":"rental-led-display","pn":"租赁","n":"P3.91 户外租赁","env":"rental","pitch":3.91,"cw":500.0,"ch":1000.0,"rw":128,"rh":256,"avg":260,"max":800,"wt":15.5},{"s":"led-poster-floor","pn":"海报屏","n":"P1.538 海报屏","env":"indoor","pitch":1.538,"cw":640.0,"ch":1920.0,"rw":416,"rh":1248,"avg":null,"max":null,"wt":49.5},{"s":"led-poster-floor","pn":"海报屏","n":"P1.86 海报屏","env":"indoor","pitch":1.86,"cw":640.0,"ch":1920.0,"rw":344,"rh":1032,"avg":null,"max":null,"wt":49.5},{"s":"led-poster-floor","pn":"海报屏","n":"P2 海报屏","env":"indoor","pitch":2.0,"cw":640.0,"ch":1920.0,"rw":320,"rh":960,"avg":null,"max":null,"wt":49.5},{"s":"led-poster-floor","pn":"海报屏","n":"P2.5 海报屏","env":"indoor","pitch":2.5,"cw":640.0,"ch":1920.0,"rw":256,"rh":768,"avg":null,"max":null,"wt":49.5}];</script>
+<script>
+(function(){
+  var DATA = window.__NV_MODELS__ || [];
+  var $ = function(id){ return document.getElementById(id); };
+  var envRadios = document.querySelectorAll('input[name="env"]');
+  function getEnv(){ for (var i=0;i<envRadios.length;i++){ if (envRadios[i].checked) return envRadios[i].value; } return 'indoor'; }
+  function fmt(n, d){ return Number(n).toLocaleString('zh-CN', {maximumFractionDigits: d==null?0:d, minimumFractionDigits: 0}); }
+  function render(){
+    var env = getEnv();
+    var w = parseFloat($('selW').value) || 6;
+    var h = parseFloat($('selH').value) || 3;
+    var dist = parseFloat($('selD').value) || 0;
+    var out = $('selOut');
+    if (w < 0.5 || h < 0.5 || w > 60 || h > 30) { out.innerHTML = '<div class="sel-empty">请填写 0.5–60 米的宽度与 0.5–30 米的高度。</div>'; return; }
+    var list = DATA.filter(function(m){ return m.env === env; });
+    if (env === 'rental') { /* rental covers indoor+outdoor, keep as is */ }
+    var maxPitch = dist > 0 ? dist * 1.0 + 0.001 : (env === 'outdoor' ? 10 : 4);
+    var cand = list.filter(function(m){ return m.pitch <= maxPitch; });
+    if (!cand.length) { out.innerHTML = '<div class="sel-empty">按这个观看距离，建议点间距 ≤ ' + fmt(maxPitch,1) + ' mm；当前条件下没有匹配型号，请减小观看距离或放宽要求。</div>'; return; }
+    cand.sort(function(a,b){ return b.pitch - a.pitch || a.cw - b.cw; });
+    // 同系列同点间距只保留一个（箱体更大者优先，箱体数量更少）
+    var seen = {}, uniq = [];
+    cand.forEach(function(m){ var k = m.s + '|' + m.pitch; if (!seen[k]) { seen[k] = 1; uniq.push(m); } });
+    var top = uniq.slice(0, 4);
+    var html = '';
+    html += '<div class="sel-hint">按最近观看距离 ' + (dist>0 ? fmt(dist,1)+' 米' : '未填') + ' 估算，建议点间距 ≤ ' + fmt(maxPitch,1) + ' mm；下面按「点间距由大到小」（越靠前越省钱）排序。</div>';
+    top.forEach(function(m, i){
+      var cols = Math.ceil(w * 1000 / m.cw), rows = Math.ceil(h * 1000 / m.ch);
+      var aw = cols * m.cw / 1000, ah = rows * m.ch / 1000;
+      var rw = cols * m.rw, rh = rows * m.rh;
+      var area = aw * ah;
+      var avg = m.avg ? area * m.avg / 1000 : null, mx = m.max ? area * m.max / 1000 : null;
+      var weight = m.wt ? cols * rows * m.wt : null;
+      html += '<div class="sel-card' + (i===0 ? ' sel-card--best' : '') + '">';
+      html += '<div class="sel-head"><div><span class="sel-series">' + m.pn + '</span><h3>' + m.n + '</h3></div>' + (i===0 ? '<span class="sel-badge">推荐</span>' : '') + '</div>';
+      html += '<div class="sel-grid">';
+      html += '<div><span>点间距</span><b>' + m.pitch + ' mm</b></div>';
+      html += '<div><span>箱体数量</span><b>' + cols + ' × ' + rows + ' = ' + (cols*rows) + ' 块</b></div>';
+      html += '<div><span>实际尺寸</span><b>' + fmt(aw,2) + ' × ' + fmt(ah,2) + ' m</b></div>';
+      html += '<div><span>整屏分辨率</span><b>' + fmt(rw) + ' × ' + fmt(rh) + '</b></div>';
+      html += '<div><span>总像素</span><b>' + fmt(rw*rh/10000, 1) + ' 万</b></div>';
+      html += '<div><span>屏体面积</span><b>' + fmt(area,1) + ' ㎡</b></div>';
+      if (avg) html += '<div><span>平均功耗</span><b>' + fmt(avg,1) + ' kW</b></div>';
+      if (mx) html += '<div><span>最大功耗</span><b>' + fmt(mx,1) + ' kW</b></div>';
+      if (weight) html += '<div><span>屏体重量</span><b>' + fmt(weight) + ' kg</b></div>';
+      html += '</div>';
+      html += '<a class="btn btn--line sel-link" href="/products/">查看 ' + m.pn + ' 参数 →</a>';
+      html += '</div>';
+    });
+    out.innerHTML = html;
+  }
+  if (document.getElementById('selForm')) {
+    $('selForm').addEventListener('input', render);
+    $('selForm').addEventListener('change', render);
+    render();
+  }
+})();
+</script><section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>把尺寸和视距发过来，先拿配置单</h2>
+        <p>提供屏体宽高、最近与最远观看距离、安装方式和用途，一个工作日内回复箱体排布、分辨率、功耗估算与参考价格。</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn--primary" href="/contact/" style="background:#fff;color:#0a3aa8">联系我们</a>
+        <a class="btn btn--ghost" href="/solutions/">查看解决方案</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <span class="brand-mark">HZ</span>
+          <span class="brand-text"><strong style="color:#fff">华泽光电</strong><span>LED 显示屏 · 深圳厂家</span></span>
+        </a>
+        <p>深圳华泽光电科技有限公司，成立于 2015 年，位于深圳宝安，集 LED 显示屏研发、生产、销售与服务于一体的国家高新技术企业。</p>
+      </div>
+      <div>
+        <h4>产品中心</h4>
+        <ul><li><a href="/products/indoor-fine-pitch/">小间距</a></li><li><a href="/products/indoor-led-display/">室内</a></li><li><a href="/products/outdoor-led-display/">户外</a></li><li><a href="/products/stadium-led-display/">体育场馆</a></li><li><a href="/products/rental-led-display/">租赁</a></li><li><a href="/products/creative-led-display/">创意显示</a></li><li><a href="/products/led-poster-floor/">海报屏</a></li></ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul><li><a href="/products/">产品中心</a></li><li><a href="/solutions/">解决方案</a></li><li><a href="/cases/">工程案例</a></li><li><a href="/news/">资讯中心</a></li><li><a href="/about/">关于华泽</a></li><li><a href="/contact/">联系我们</a></li><li><a href="/tools/selector/">选型工具</a></li></ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul class="footer-contact">
+          <li><span>手机/微信</span><b>180 3814 1365</b></li>
+          <li><span>座机</span><b>0755-2320 6492</b></li>
+          <li><span>邮箱</span><b><a href="mailto:nicole@nationvisionled.com">nicole@nationvisionled.com</a></b></li>
+          <li><span>地址</span><b>深圳市宝安区石岩街道塘头社区科技四路精诚达工业园 C 栋</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 深圳华泽光电科技有限公司 版权所有</span>
+      <span>周一至周六 09:00–18:00</span>
+    </div>
+  </div>
+</footer>
+<div class="float-contact">
+  <a href="tel:+8618038141365" title="电话咨询">电话</a>
+  <a class="alt" href="/contact/" title="联系我们">询价</a>
+</div>
+<script>
+(function(){
+  var t=document.getElementById('navToggle'),n=document.getElementById('nav');
+  if(t&&n){t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});}
+})();
+</script>
+<script>var _hmt=_hmt||[];(function(){var hm=document.createElement("script");hm.src="https://hm.baidu.com/hm.js?6dc0d24f14f8299de4d8a85995403da8";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();</script>
+</body>
+</html>
