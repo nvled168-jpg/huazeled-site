@@ -345,3 +345,16 @@ figure figcaption{line-height:1.6}
 .brand-logo{height:48px;width:auto;display:block}
 .site-footer .brand-logo{height:38px}
 @media (max-width:560px){.brand-logo{height:32px}.site-footer .brand-logo{height:30px}}
+
+/* About: case groups + brochure */
+.case-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.case-group{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.case-group h3{font-size:17px;margin-bottom:12px}
+.case-group ul{display:flex;flex-wrap:wrap;gap:8px}
+.case-group li{font-size:13.5px;color:#2a3442;background:var(--soft);border-radius:8px;padding:5px 10px}
+.brochure-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.brochure-grid figure{margin:0}
+.brochure-grid img{border-radius:10px;border:1px solid var(--line);width:100%}
+.brochure-grid figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;text-align:center}
+@media (max-width:960px){.brochure-grid{grid-template-columns:repeat(3,1fr)}.case-groups{grid-template-columns:1fr}}
+@media (max-width:560px){.brochure-grid{grid-template-columns:repeat(2,1fr)}}
