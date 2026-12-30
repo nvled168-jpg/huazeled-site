@@ -110,10 +110,12 @@
       if (mx) html += '<div><span>最大功耗</span><b>' + fmt(mx,1) + ' kW</b></div>';
       if (weight) html += '<div><span>屏体重量</span><b>' + fmt(weight) + ' kg</b></div>';
       html += '</div>';
-      html += '<a class="btn btn--line sel-link" href="/products/">查看 ' + m.pn + ' 参数 →</a>';
+      html += '<a class="btn btn--line sel-link" data-slug="' + m.s + '">查看 ' + m.pn + ' 参数 →</a>';
       html += '</div>';
     });
     out.innerHTML = html;
+    var links = out.querySelectorAll('.sel-link');
+    for (var k=0;k<links.length;k++){ links[k].setAttribute('href', '/products/' + links[k].getAttribute('data-slug') + '/'); }
   }
   if (document.getElementById('selForm')) {
     $('selForm').addEventListener('input', render);
