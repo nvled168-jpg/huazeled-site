@@ -101,6 +101,7 @@ ul{margin:0;padding:0;list-style:none}
 
 /* Cards */
 .grid{display:grid;gap:24px}
+.grid>*{min-width:0}
 .grid-3{grid-template-columns:repeat(3,1fr)}
 .grid-4{grid-template-columns:repeat(4,1fr)}
 .grid-2{grid-template-columns:repeat(2,1fr)}
