@@ -340,3 +340,8 @@ figure figcaption{line-height:1.6}
   .sel-grid{grid-template-columns:1fr 1fr}
   .sel-row{grid-template-columns:1fr 1fr}
 }
+
+/* Logo */
+.brand-logo{height:40px;width:auto;display:block}
+.site-footer .brand-logo{height:34px}
+@media (max-width:560px){.brand-logo{height:32px}.site-footer .brand-logo{height:30px}}
