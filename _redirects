@@ -1,0 +1,8 @@
+# 旧站 PHP 地址迁移到新站栏目
+/product/*            /products/    301
+/about/*              /about/       301
+/news/news.php*       /news/        301
+/news/shownews.php*   /news/        301
+/news/*.php           /news/        301
+/contact.php          /contact/     301
+/index.php            /             301
