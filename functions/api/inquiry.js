@@ -65,6 +65,7 @@ export async function onRequestPost({ request, env }) {
           to: [env.INQUIRY_TO],
           subject: "huazeled.com 新询盘：" + name,
           text: text.replace(/\*\*/g, "").replace(/^> /gm, ""),
+          ...(email && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? { reply_to: email } : {}),
         }),
       })
     );
