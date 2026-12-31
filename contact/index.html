@@ -96,7 +96,7 @@
     fetch('/api/inquiry', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data)})
       .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
       .then(function(j){
-        if (j && j.ok) { msg.className = 'inq-msg inq-msg--ok'; msg.textContent = '已收到，我们会在一个工作日内联系你。急事可直接加微信 17704089316。'; f.reset(); }
+        if (j && j.ok) { msg.className = 'inq-msg inq-msg--ok'; msg.textContent = '已收到，我们会在一个工作日内联系你。急事可直接加微信 17704089316。'; f.reset(); if (window._hmt) { _hmt.push(['_trackEvent', '询盘', '提交成功', data.scene || '未填场景']); } }
         else if (j && j.error === 'too_many_requests') { msg.className = 'inq-msg inq-msg--err'; msg.textContent = '提交太频繁了，请稍后再试；急事可直接加微信 17704089316。'; }
         else { msg.className = 'inq-msg inq-msg--err'; msg.textContent = '在线表单暂时不可用，请直接电话/微信 177 0408 9316，或发邮件到 nicole@nationvisionled.com。'; }
       })
@@ -230,7 +230,7 @@
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/assets/js/wechat.js?v=1" defer></script>
+<script src="/assets/js/wechat.js?v=2" defer></script>
 <script>
 (function(){
   var t=document.getElementById('navToggle'),n=document.getElementById('nav');

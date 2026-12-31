@@ -61,3 +61,19 @@
   if (copy) copy.addEventListener('click', copyId);
   if (idEl) idEl.addEventListener('click', copyId);
 })();
+
+
+// 百度统计事件：微信弹窗、复制微信号、点击电话
+(function () {
+  function track(cat, act, label) {
+    if (window._hmt) { try { _hmt.push(['_trackEvent', cat, act, label || '']); } catch (e) {} }
+  }
+  var openBtn = document.getElementById('wcOpen');
+  if (openBtn) openBtn.addEventListener('click', function () { track('联系', '打开微信弹窗', '悬浮按钮'); });
+  var copyBtn = document.getElementById('wcCopy');
+  if (copyBtn) copyBtn.addEventListener('click', function () { track('联系', '复制微信号', '弹窗'); });
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+    if (a) track('联系', '点击电话', a.getAttribute('href'));
+  }, true);
+})();
