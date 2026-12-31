@@ -53,6 +53,21 @@
 - 大连华瑞大厦户外屏安装（中国·大连，透明 LED 显示屏 · P3.91-7.8，IP68）：https://www.huazeled.com/cases/dalian-huarui-tower/
 - 上海商业空间室内屏（中国·上海，室内 LED 显示屏 · P2.5）：https://www.huazeled.com/cases/shanghai-indoor-p2-5/
 - 首尔天幕屏安装（韩国·首尔，户外 LED · 天幕屏配置）：https://www.huazeled.com/cases/seoul-sky-screen/
+- 山西朔州彩业研究院会议室屏（P1.2）（山西·朔州，会议室 · P1.2 · 倒装 COB）：https://www.huazeled.com/cases/shuozhou-caiye-institute-p1-2/
+- 上海泰昌股份会议室屏（P2.5）（上海，企业会议室 · P2.5 室内）：https://www.huazeled.com/cases/shanghai-taichang-hq-p2-5/
+- 东莞老干部大学软模屏（P2.5）（广东·东莞，教学空间 · 软模弧形 · P2.5）：https://www.huazeled.com/cases/dongguan-cadre-college-p2-5/
+- 汉中农业科技馆室内屏（P2）（陕西·汉中，科技馆展项 · P2 室内）：https://www.huazeled.com/cases/hanzhong-agri-science-hall-p2/
+- 三亚海旅免税店弧形拐角裸眼 3D 屏（P6）（海南·三亚，免税店外立面 · 弧形转角 · P6 裸眼 3D）：https://www.huazeled.com/cases/sanya-duty-free-naked-eye-p6/
+- 湖北博物馆恐龙广场户外双立柱屏（P5）（湖北，广场 · 双立柱结构 · P5）：https://www.huazeled.com/cases/hubei-museum-dinosaur-plaza-p5/
+- 深圳赛格电子广场户外屏（P4）（广东·深圳，电子广场外立面 · P4）：https://www.huazeled.com/cases/shenzhen-seg-plaza-p4/
+- 成都太古里裸眼 3D 大屏（P8）（四川·成都，商圈转角 · 裸眼 3D · P8）：https://www.huazeled.com/cases/chengdu-taikoo-li-naked-eye-p8/
+- 广东清远古龙峡栈道特效屏（P3.91）（广东·清远，景区栈道 · 特效地砖 · P3.91）：https://www.huazeled.com/cases/qingyuan-gulongxia-plank-p3-91/
+- 新疆星辰汇时光隧道屏（P3.91）（新疆，商业空间 · 时光隧道 · P3.91）：https://www.huazeled.com/cases/xinjiang-ol-star-tunnel-p3-91/
+- 2018 冬奥会舞台冰屏（P3.91）（海外，舞台演出 · 透明冰屏 · P3.91）：https://www.huazeled.com/cases/winter-olympics-stage-ice-p3-91/
+- 深圳皇庭广场透明屏（P3.91）（广东·深圳，购物中心中庭 · 透明屏 · P3.91）：https://www.huazeled.com/cases/shenzhen-huangting-plaza-transparent-p3-91/
+- 汉中农业科技馆树形屏（P2.5）（陕西·汉中，科技馆 · 树形异形 · P2.5）：https://www.huazeled.com/cases/hanzhong-agri-tree-p2-5/
+- 上海世博会球形屏（P3）（上海，世博会 · 球形屏 · P3）：https://www.huazeled.com/cases/shanghai-expo-sphere-p3/
+- 辽宁博物馆球形屏（P4）（辽宁，博物馆中庭 · 球形屏 · P4）：https://www.huazeled.com/cases/liaoning-museum-sphere-p4/
 
 ## 技术文章
 - LED 显示屏招标参数怎么写：一份能落地的参数清单（2026年12月31日）：https://www.huazeled.com/news/led-tender-spec-how-to-write/
