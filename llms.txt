@@ -80,6 +80,17 @@
 - 南京动物园栈道特效屏（P3.91）（江苏·南京，景区栈道 · 特效地砖 · P3.91）：https://www.huazeled.com/cases/nanjing-zoo-plank-p3-91/
 - 河南信阳万达广场沉浸式体验馆（P2.5）（河南·信阳，商业体 · 沉浸式空间 · P2.5）：https://www.huazeled.com/cases/xinyang-wanda-immersive-p2-5/
 - 贵州毕节湿地公园户外屏（P10）（贵州·毕节，公园 · 户外屏 · P10）：https://www.huazeled.com/cases/bijie-wetland-park-outdoor-p10/
+- 杭州商会大厦墙面与地面屏（P1.56 + 地面 P3.91）（浙江·杭州，大厦大堂 · 墙面 P1.56 + 地面 P3.91）：https://www.huazeled.com/cases/hangzhou-chamber-avenue-wall-floor-p1-56/
+- 乌鲁木齐万达广场互动屏（P2.5）（新疆·乌鲁木齐，商场 · 互动屏 · P2.5）：https://www.huazeled.com/cases/wulumuqi-wanda-interactive-p2-5/
+- 广州网红直播间背景屏（P1.8）（广东·广州，直播间 · 背景屏 · P1.8）：https://www.huazeled.com/cases/guangzhou-live-stream-room-p1-8/
+- 绿都世贸广场 TOP ONE 会所户外屏（P8）（会所，会所外立面 · P8 户外）：https://www.huazeled.com/cases/lvdu-world-trade-club-p8/
+- 汉中农业科技馆互动特效地砖屏（P3.91）（陕西·汉中，科技馆 · 互动地砖 · P3.91）：https://www.huazeled.com/cases/hanzhong-agri-interactive-floor-p3-91/
+- 辽宁雨桐博物馆天幕屏（P4）+ 地砖屏（P3.91）（辽宁，博物馆 · 天幕 P4 + 地砖 P3.91）：https://www.huazeled.com/cases/liaoning-yutong-museum-canopy-floor/
+- 辽宁丹东凤凰山景区栈道特效屏（P3.91）（辽宁·丹东，景区栈道 · 特效地砖 · P3.91）：https://www.huazeled.com/cases/dandong-fenghuangshan-plank-p3-91/
+- 贵阳东原财富广场弧形透明屏（P3.91）（贵州·贵阳，商业广场 · 弧形透明 · P3.91）：https://www.huazeled.com/cases/guiyang-dongyuan-curved-transparent-p3-91/
+- 西安中国黄金旗舰店透明屏（P3.91）（陕西·西安，旗舰店橱窗 · 透明屏 · P3.91）：https://www.huazeled.com/cases/xian-china-gold-flagship-transparent-p3-91/
+- 上海万象城火锅城飘带屏（P2.5）（上海，餐饮空间 · 飘带造型 · P2.5）：https://www.huazeled.com/cases/shanghai-mixc-hotpot-ribbon-p2-5/
+- 杭州千岛湖时光隧道屏（P3 弧形 + P3.91 地砖）（浙江·杭州，文旅 · 时光隧道 · P3 弧形 + P3.91 地砖）：https://www.huazeled.com/cases/hangzhou-qiandaohu-tunnel-p3-p3-91/
 
 ## 技术文章
 - LED 显示屏招标参数怎么写：一份能落地的参数清单（2026年12月31日）：https://www.huazeled.com/news/led-tender-spec-how-to-write/
