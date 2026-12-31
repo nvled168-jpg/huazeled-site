@@ -425,3 +425,14 @@ figure figcaption{line-height:1.6}
 
 /* 案例/内页大图铺满容器 */
 .media img{display:block;width:100%;height:auto}
+
+/* 事实卡：手机上把表格行变成卡片，免横向滚动 */
+@media (max-width:640px){
+  .table-wrap.facts{overflow:visible;border:0;background:transparent;border-radius:0}
+  .facts table.data{min-width:0;display:block;width:100%}
+  .facts table.data tbody{display:block}
+  .facts table.data tr{display:block;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);padding:12px 14px;margin:0 0 8px}
+  .facts table.data tr+tr{border-top:1px solid var(--line)}
+  .facts table.data th{display:block;background:transparent;border:0;padding:0 0 4px;width:auto;font-size:12px;letter-spacing:.04em;color:var(--muted)}
+  .facts table.data td{display:block;padding:0;border:0;width:auto;font-size:14.5px;line-height:1.65;white-space:normal;word-break:break-word}
+}
