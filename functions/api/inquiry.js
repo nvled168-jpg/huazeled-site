@@ -55,6 +55,22 @@ export async function onRequestPost({ request, env }) {
       })
     );
   }
+  if (env.PUSHPLUS_TOKEN) {
+    tasks.push(
+      fetch("https://www.pushplus.plus/send", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          token: env.PUSHPLUS_TOKEN,
+          title: "huazeled.com 新询盘：" + name,
+          content: text,
+          template: "markdown",
+        }),
+      })
+        .then((r) => (r.ok ? r.json() : { code: 0 }))
+        .then((j) => ({ ok: !!(j && j.code === 200) }))
+    );
+  }
   if (env.RESEND_API_KEY && env.INQUIRY_TO) {
     tasks.push(
       fetch("https://api.resend.com/emails", {
