@@ -55,6 +55,22 @@ export async function onRequestPost({ request, env }) {
       })
     );
   }
+  if (env.WXPUSHER_SPT) {
+    tasks.push(
+      fetch("https://wxpusher.zjiecode.com/api/send/message/simple-push", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          spt: env.WXPUSHER_SPT,
+          summary: "huazeled.com 新询盘：" + name,
+          content: text.replace(/\*\*/g, "").replace(/^> /gm, ""),
+          contentType: 1,
+        }),
+      })
+        .then((r) => (r.ok ? r.json() : { code: 0 }))
+        .then((j) => ({ ok: !!(j && j.code === 1000) }))
+    );
+  }
   if (env.PUSHPLUS_TOKEN) {
     tasks.push(
       fetch("https://www.pushplus.plus/send", {
