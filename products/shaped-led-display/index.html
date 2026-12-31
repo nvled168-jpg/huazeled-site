@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://www.huazeled.com/assets/images/products/shaped-led-display-1.webp">
 <meta name="theme-color" content="#0a0e14">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/style.css?v=3131ed65">
+<link rel="stylesheet" href="/assets/css/style.css?v=b49a62ad">
 
 <meta name="baidu-site-verification" content="codeva-0N5d0DOWls"><meta name="360-site-verification" content="e67cd58e3e4f90c846032d0272c64949">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "Product", "name": "LED 异形屏 / 创意屏 / 软膜屏", "description": "模组 320 × 160 mm 柔性拼接，P1.53–P3.076 五个型号，3840 Hz 刷新；用于球形、弧形、飘带、树形等异形造型。", "brand": {"@type": "Brand", "name": "华泽光电"}, "image": "https://www.huazeled.com/assets/images/products/shaped-led-display-1.webp", "category": "LED 显示屏"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "异形屏怎么做出来的？要开模吗？", "acceptedAnswer": {"@type": "Answer", "text": "用 320×160 mm 柔性模组在钢架上按造型排布：球形按经纬度分片，弧形按弧长分格。不需要为每个造型单独开模，但要按造型做钢架与排布线图。"}}, {"@type": "Question", "name": "球形、圆柱的像素和素材怎么算？", "acceptedAnswer": {"@type": "Answer", "text": "按展开面积算，公式与平面屏相同（宽×高÷点间距²）。球面顶部会收敛，内容要按展开图做校正，否则极点会被拉伸；我们出图时给出展开尺寸与像素，内容方按这个做素材。"}}, {"@type": "Question", "name": "刷新率 1,920 Hz 和 3,840 Hz 差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "3,840 Hz 用于上镜（摄像机、直播），低刷新率在镜头里会出现扫描线；纯人眼观看的室内造型，1,920 Hz 已看不出闪烁，预算紧时可以选。"}}, {"@type": "Question", "name": "能做成户外造型吗？", "acceptedAnswer": {"@type": "Answer", "text": "本系列以室内造型为主（中庭、展厅、舞台）。户外造型要单独评估防护与排水，建议先把造型图发过来再定方案。"}}]}]}</script>
@@ -206,9 +206,22 @@
   </div>
 </footer>
 <div class="float-contact">
+  <a href="#" id="wcOpen" class="alt" title="加微信" aria-haspopup="dialog">微信</a>
   <a href="tel:+8617704089316" title="电话咨询">电话</a>
-  <a class="alt" href="/contact/" title="联系我们">询价</a>
+  <a href="/contact/" title="询价">询价</a>
 </div>
+<div class="wc-modal" id="wcModal" role="dialog" aria-modal="true" aria-labelledby="wcTitle" aria-hidden="true">
+  <div class="wc-card">
+    <button class="wc-close" id="wcClose" type="button" aria-label="关闭">×</button>
+    <div class="wc-eyebrow">微信咨询</div>
+    <h3 id="wcTitle">加微信，发尺寸和视距</h3>
+    <div class="wc-id" id="wcId" title="点击复制">17704089316</div>
+    <button class="btn btn--primary wc-copy" id="wcCopy" type="button">复制微信号</button>
+    <p class="wc-tip">复制后在微信「添加朋友」里粘贴搜索；备注「LED 屏」会优先通过。</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/js/wechat.js?v=1" defer></script>
 <script>
 (function(){
   var t=document.getElementById('navToggle'),n=document.getElementById('nav');

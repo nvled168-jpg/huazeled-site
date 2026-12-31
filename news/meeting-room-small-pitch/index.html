@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://www.huazeled.com/assets/images/market-corporate.webp">
 <meta name="theme-color" content="#0a0e14">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/style.css?v=3131ed65">
+<link rel="stylesheet" href="/assets/css/style.css?v=b49a62ad">
 
 <meta name="baidu-site-verification" content="codeva-0N5d0DOWls"><meta name="360-site-verification" content="e67cd58e3e4f90c846032d0272c64949">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "会议室屏幕为什么转向了小间距 LED", "description": "远程会议把会议室从投影推向了 LED。制约因素不是分辨率，而是屏幕必须装进去的那面墙。", "datePublished": "2026-10-27", "dateModified": "2026-10-27", "image": "https://www.huazeled.com/assets/images/market-corporate.webp", "author": {"@type": "Organization", "name": "深圳华泽光电科技有限公司"}, "publisher": {"@type": "Organization", "name": "深圳华泽光电科技有限公司"}, "mainEntityOfPage": "https://www.huazeled.com/news/meeting-room-small-pitch/"}</script>
@@ -129,9 +129,22 @@
   </div>
 </footer>
 <div class="float-contact">
+  <a href="#" id="wcOpen" class="alt" title="加微信" aria-haspopup="dialog">微信</a>
   <a href="tel:+8617704089316" title="电话咨询">电话</a>
-  <a class="alt" href="/contact/" title="联系我们">询价</a>
+  <a href="/contact/" title="询价">询价</a>
 </div>
+<div class="wc-modal" id="wcModal" role="dialog" aria-modal="true" aria-labelledby="wcTitle" aria-hidden="true">
+  <div class="wc-card">
+    <button class="wc-close" id="wcClose" type="button" aria-label="关闭">×</button>
+    <div class="wc-eyebrow">微信咨询</div>
+    <h3 id="wcTitle">加微信，发尺寸和视距</h3>
+    <div class="wc-id" id="wcId" title="点击复制">17704089316</div>
+    <button class="btn btn--primary wc-copy" id="wcCopy" type="button">复制微信号</button>
+    <p class="wc-tip">复制后在微信「添加朋友」里粘贴搜索；备注「LED 屏」会优先通过。</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/js/wechat.js?v=1" defer></script>
 <script>
 (function(){
   var t=document.getElementById('navToggle'),n=document.getElementById('nav');

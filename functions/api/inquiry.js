@@ -26,6 +26,21 @@ export async function onRequestPost({ request, env }) {
     return json({ ok: false, error: "missing_fields" }, 400);
   }
 
+  // 同 IP 每小时最多 3 条，防止刷爆每日推送额度（缓存不可用时自动放行）
+  const ip = request.headers.get("CF-Connecting-IP") || "";
+  if (ip) {
+    try {
+      const cache = typeof caches !== "undefined" && caches.default ? caches.default : null;
+      if (cache) {
+        const key = new Request("https://huazeled.com/__rl/inquiry/" + ip.replace(/[^a-fA-F0-9:.]/g, "_"), { method: "GET" });
+        const hit = await cache.match(key);
+        const n = hit ? parseInt(await hit.text(), 10) || 0 : 0;
+        if (n >= 3) return json({ ok: false, error: "too_many_requests" }, 429);
+        await cache.put(key, new Response(String(n + 1), { headers: { "Cache-Control": "max-age=3600", "content-type": "text/plain" } }));
+      }
+    } catch (e) { /* 计数失败不影响询盘送达 */ }
+  }
+
   const text = [
     "**huazeled.com 新询盘**",
     "> 称呼：" + name,
