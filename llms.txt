@@ -68,6 +68,18 @@
 - 汉中农业科技馆树形屏（P2.5）（陕西·汉中，科技馆 · 树形异形 · P2.5）：https://www.huazeled.com/cases/hanzhong-agri-tree-p2-5/
 - 上海世博会球形屏（P3）（上海，世博会 · 球形屏 · P3）：https://www.huazeled.com/cases/shanghai-expo-sphere-p3/
 - 辽宁博物馆球形屏（P4）（辽宁，博物馆中庭 · 球形屏 · P4）：https://www.huazeled.com/cases/liaoning-museum-sphere-p4/
+- 香港华为展厅地砖屏（P3.91）（香港，品牌展厅 · 互动地砖 · P3.91）：https://www.huazeled.com/cases/hongkong-huawei-hall-floor-p3-91/
+- 五菱宏光展会球形屏（P2.5）（展会，车展展台 · 球形屏 · P2.5）：https://www.huazeled.com/cases/wuling-exhibition-sphere-p2-5/
+- 顺德华侨城饭店舞台天幕透明屏（P3.91）（广东·佛山，酒店宴会厅 · 舞台天幕 · P3.91）：https://www.huazeled.com/cases/shunde-oct-hotel-stage-transparent-p3-91/
+- 昆明恒大售楼中心透明屏（P3.91）（云南·昆明，售楼中心 · 玻璃幕墙 · P3.91）：https://www.huazeled.com/cases/kunming-hengda-sales-center-transparent-p3-91/
+- 洛阳第二儿童医院透明屏（P2.8）（河南·洛阳，医院 · 玻璃幕墙 · P2.8）：https://www.huazeled.com/cases/luoyang-children-hospital-transparent-p2-8/
+- 大连重工集团透明屏（P3.91）（辽宁·大连，企业展厅 · 玻璃隔断 · P3.91）：https://www.huazeled.com/cases/dalian-heavy-industry-transparent-p3-91/
+- 杭州希尔顿酒店宴会会议屏（P2）（浙江·杭州，酒店 · 宴会与会议 · P2）：https://www.huazeled.com/cases/hangzhou-hilton-hotel-p2/
+- 北京太古里裸眼 3D 大屏（P4）（北京，商圈 · 裸眼 3D · P4）：https://www.huazeled.com/cases/beijing-taikoo-li-naked-eye-p4/
+- 茂名百乐门东汇城户外屏（P10）（广东·茂名，商业综合体 · 楼体 · P10）：https://www.huazeled.com/cases/maoming-donghui-plaza-outdoor-p10/
+- 南京动物园栈道特效屏（P3.91）（江苏·南京，景区栈道 · 特效地砖 · P3.91）：https://www.huazeled.com/cases/nanjing-zoo-plank-p3-91/
+- 河南信阳万达广场沉浸式体验馆（P2.5）（河南·信阳，商业体 · 沉浸式空间 · P2.5）：https://www.huazeled.com/cases/xinyang-wanda-immersive-p2-5/
+- 贵州毕节湿地公园户外屏（P10）（贵州·毕节，公园 · 户外屏 · P10）：https://www.huazeled.com/cases/bijie-wetland-park-outdoor-p10/
 
 ## 技术文章
 - LED 显示屏招标参数怎么写：一份能落地的参数清单（2026年12月31日）：https://www.huazeled.com/news/led-tender-spec-how-to-write/
